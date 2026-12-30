@@ -1,0 +1,19 @@
+# Board-specific Wi-Fi settings
+secrets.h
+
+# Local test and Python environments
+__pycache__/
+*.py[cod]
+.venv/
+build/
+*.uf2
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
